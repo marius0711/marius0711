@@ -50,4 +50,4 @@ Also: Kubernetes, Go (operator pattern) — from a separate cloud infrastructure
 
 ---
 
-*All projects use synthetic data with injected ground-truth errors for validation — because knowing the exact answer is the only way to write a test that means something.*
+*All projects use synthetic data with injected ground-truth errors for validation*
